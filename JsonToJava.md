@@ -23,4 +23,4 @@ Specify all values for json fields with non-null values. By doing so, the genera
 
 **Running the sample**
 
-< $ ./sample-run.sh  >
+` $ ./sample-run.sh `
