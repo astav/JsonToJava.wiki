@@ -1,4 +1,4 @@
-== **Summary** ==
+# Summary
 
 A JsonToJava source class file generator that deduces the schema based on supplied sample json data and generate the necessary java data structures.
 
@@ -23,4 +23,4 @@ Specify all values for json fields with non-null values. By doing so, the genera
 
 **Running the sample**
 
-{{{ $ ./sample-run.sh  }}}
+< $ ./sample-run.sh  >
