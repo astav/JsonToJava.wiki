@@ -2,7 +2,7 @@
 
 A JsonToJava source class file generator that deduces the schema based on supplied sample json data and generate the necessary java data structures.
 
-It encourages teams to //think in Json// first, before writing actual code. 
+It encourages teams to _think in Json_ first, before writing actual code. 
 
 **Features**
 * Can generate classes for an arbitrarily complex hierarchy (recursively)
