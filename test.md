@@ -1,0 +1,1 @@
+{"code":200,"status":"OK","data":{"timings":{"Fajr":"05:33","Sunrise":"06:38","Dhuhr":"12:05","Asr":"15:11","Sunset":"17:33","Maghrib":"17:33","Isha":"18:38","Imsak":"05:23","Midnight":"00:06"},"date":{"readable":"24 Jan 2017","timestamp":"1485257128"}}}
